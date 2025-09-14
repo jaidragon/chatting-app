@@ -1,0 +1,22 @@
+{
+  "name": "nodejs-server-chatting",
+  "version": "1.0.0",
+  "description": "1. Backend setting : database setting, web socket setting\r 2. Frontend setting : web socket setting\r 3. Backend & Frontennd connection test\r 4. User Log-in\r 5. Exchange message",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "http": "^0.0.1-security",
+    "mongoose": "^8.18.1",
+    "nodemon": "^3.1.10",
+    "socket.io": "^4.8.1"
+  }
+}
